@@ -59,7 +59,7 @@ Address | Description | Sample
  15 | BASE_COS | 2967
  16 | PLAYBACK_BASE_POSITION (Now BASE_MEASURED_ANGLE) | 0
  17 | SENT_BASE_POSITION | 0
- 18 | SLOPE_BASE_POSITION (Now Joint 6 measured angle) | 0
+ 18 | SLOPE_BASE_POSITION (Now Joint 7 measured angle) | 0
  19 | empty | 2147483647
  &nbsp; | **Joint 2: PIVOT**
  20 | PIVOT_POSITION_AT | 0
@@ -70,7 +70,7 @@ Address | Description | Sample
  25 | PIVOT_COS | 56
  26 | PLAYBACK_PIVOT_POSITION (Now PIVOT_MEASURED_ANGLE) | 0
  27 | SENT_PIVOT_POSITION | 0
- 28 | SLOPE_PIVOT_POSITION (Now Joint 6 torque) | 0
+ 28 | SLOPE_PIVOT_POSITION (Now Joint 7 torque) | 0
  29 | empty | 2147483647
  &nbsp; | **Joint 3: END**
  30 | END_POSITION_AT | 0
@@ -81,7 +81,7 @@ Address | Description | Sample
  35 | END_COS | 3063
  36 | PLAYBACK_END_POSITION (Now END_MEASURED_ANGLE) | 0
  37 | SENT_END_POSITION | 0
- 38 | SLOPE_END_POSITION (Now Joint 7 measured angle)| 0
+ 38 | SLOPE_END_POSITION (Now Joint 6 measured angle)| 0
  39 | empty | 2147483647
  &nbsp; | **Joint 4: ANGLE**
  40 | ANGLE_POSITION_AT | 0
@@ -92,7 +92,7 @@ Address | Description | Sample
  45 | ANGLE_COS | 3675
  46 | PLAYBACK_ANGLE_POSITION (Now ANGLE_MEASURED_ANGLE) | 0
  47 | SENT_ANGLE_POSITION | 0
- 48 | SLOPE_ANGLE_POSITION (Now Joint 7 torque)| 0
+ 48 | SLOPE_ANGLE_POSITION (Now Joint 6 torque)| 0
  49 | empty | 2147483647
  &nbsp; | **Joint 5: ROT**
  50 | ROT_POSITION_AT | 0
